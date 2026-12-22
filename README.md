@@ -66,4 +66,6 @@ Review and understand every query before presenting or submitting it. Preserve t
 
 ## Team details
 
-Fill in group number, member names, student IDs, repository contributions, database version and plotting tool in the final project materials. Do not commit credentials or personal access tokens.
+Syed Hassan Abdullah - 004465/BSCS/F24-A
+Muhammad Abdullah - 004466/BSCS/F24-A
+Khubaib Saeed Malik - 004468/BSCS/F24-A
