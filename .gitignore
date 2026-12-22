@@ -1,0 +1,32 @@
+# Raw or derived dataset files — keep out of Git
+*.csv
+*.csv.gz
+*.zip
+*.sql.gz
+*.dump
+*.bak
+data/
+raw/
+exports/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local database output and logs
+*.log
+mysql.log
+*.out
+*.tmp
+
+# Python/editor/OS generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.vscode/
